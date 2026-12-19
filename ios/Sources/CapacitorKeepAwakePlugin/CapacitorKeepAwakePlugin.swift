@@ -8,7 +8,7 @@ import UIKit
  */
 @objc(CapacitorKeepAwakePlugin)
 public class CapacitorKeepAwakePlugin: CAPPlugin, CAPBridgedPlugin {
-    private let pluginVersion: String = "9.0.0"
+    private let pluginVersion: String = "9.0.1"
     public let identifier = "CapacitorKeepAwakePlugin"
     public let jsName = "CapacitorKeepAwake"
     public let pluginMethods: [CAPPluginMethod] = [
